@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "style.scorelook/scorelook-style",
+  "title": "ScoreLook US — Real Leather & Makeup MCP",
+  "description": "Free read-only US leather label decoder, 50-state NOAA climate atlas, price-watch & makeup engine.",
+  "version": "1.7.0",
+  "websiteUrl": "https://scorelook.style/mcp-server",
+  "repository": {
+    "url": "https://github.com/drakkB/scorelook-style-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scorelook.style/mcp"
+    }
+  ]
+}
