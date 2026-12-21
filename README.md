@@ -6,12 +6,15 @@
 
 Free, stateless, read-only **Model Context Protocol (MCP)** server operated by **[ScoreLook US (`scorelook.style`)](https://scorelook.style/)**.
 
-It gives AI assistants (Claude, Cursor, Windsurf, VS Code, ChatGPT connectors, and custom agents) deterministic access to **15 tools** and **7 open datasets/resources** covering FTC 16 CFR Part 24 real-leather label verification, 226 verified US real-leather apparel & footwear pieces across 44 brands, NOAA 1991–2020 50-state leather climate & clothing sales-tax calendars, 5-year cost-per-wear price-watch math, and an outfit-matched makeup engine.
+It gives AI assistants (Claude, Cursor, Windsurf, VS Code, ChatGPT connectors, and custom agents) deterministic access to **15 tools** and **7 open datasets/resources** covering **4-jurisdiction real-leather label decoding** (US FTC 16 CFR Part 24, EU France Decree 2010-29 & Italy D.Lgs. 68/2020, UK Footwear 1995 & DMCC Act 2024, and Japan CAA `天然皮革` / `合成皮革`), 226 verified US real-leather apparel & footwear pieces across 44 brands, NOAA 1991–2020 50-state leather climate & clothing sales-tax calendars, 5-year cost-per-wear price-watch math, and an outfit-matched makeup engine.
 
 - **Remote Streamable HTTP endpoint:** `https://scorelook.style/mcp`
 - **Documentation:** `https://scorelook.style/mcp-server`
 - **SEP-1649 Server Card:** `https://scorelook.style/.well-known/mcp/server-card.json`
 - **Registry Manifest:** `https://scorelook.style/server.json`
+- **A2A Agent Card:** `https://scorelook.style/.well-known/agent-card.json`
+- **AI Discovery Catalog:** `https://scorelook.style/.well-known/ai-catalog.json`
+- **Glama Ownership Manifest:** `https://scorelook.style/.well-known/glama.json`
 - **Authentication:** None required (no API key, no cookies, no user tracking, zero image uploads)
 
 ---
@@ -58,7 +61,7 @@ curl -sS https://scorelook.style/mcp \
 
 | Tool | What it does |
 |---|---|
-| `decode_leather_label` | Decode any US product composition line under FTC 16 CFR Part 24 (real whole-hide vs. bonded/recycled/PU/faux) |
+| `decode_leather_label` | Decode English, French, Italian or Japanese garment/footwear composition tags under 4 legal frameworks: US FTC 16 CFR Part 24, EU (France Decree 2010-29 & Italy D.Lgs. 68/2020), UK Footwear 1995 / DMCC Act 2024 & Japan CAA (`天然皮革` vs. `合成皮革` / `人工皮革` / `床革`) |
 | `match_makeup_to_outfit` | Compute deterministic lip, eyelid & cheek shades, hex swatches, finishes and steps for 13 statement fabrics + hair/skin |
 | `search_us_real_leather` | Filter 152 verified in-stock US real-leather skirts, pants, dresses & jackets by USD budget, hide, lining and origin |
 | `search_us_leather_footwear` | Filter 74 verified in-stock US real-leather pumps, slingbacks, ankle boots & knee-high boots |
